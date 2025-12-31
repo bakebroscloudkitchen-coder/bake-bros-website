@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bake Bros | Cloud Kitchen</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Bake Bros – Homemade cakes, pastries, desserts, cake jars & cookies. Freshly baked on order."
+  />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      background: #fff7f3;
+      color: #3a2a24;
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: url("bake-bros-logo.png") no-repeat center center;
+      background-size: 70vmin;
+      opacity: 0.05;
+      z-index: -1;
+      pointer-events: none;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    /* HEADER */
+    header {
+      background: linear-gradient(135deg, #ffddd2, #ffe5ec);
+      padding: 1.2rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .logo-img {
+      height: 42px;
+    }
+
+    .logo {
+      font-size: 1.4rem;
+      font-weight: 700;
+    }
+
+    .logo span {
+      color: #e66a6a;
+    }
+
+    .btn-primary {
+      background: #25d366;
+      color: white;
+      padding: 0.7rem 1.4rem;
+      border-radius: 999px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    section {
+      padding: 2.5rem 0;
+    }
+
+    /* HERO */
+    .hero {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .hero h1 span {
+      color: #e66a6a;
+    }
+
+    /* MENU */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.2rem;
+      margin-top: 1rem;
+    }
+
+    .card {
+      background: #fff;
+      padding: 1.2rem;
+      border-radius: 1.2rem;
+      box-shadow: 0 10px 26px rgba(0,0,0,0.05);
+      font-weight: 600;
+      text-align: center;
+    }
+
+    /* BROCHURE */
+    .brochure-img {
+      width: 100%;
+      max-width: 1000px;
+      border-radius: 1.2rem;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid #f3d9cf;
+      padding: 1.5rem 0;
+      font-size: 0.85rem;
+    }
+
+    footer .row {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .hero,
+      .menu-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="container nav">
+    <div class="logo-wrap">
+      <img src="bake-bros-logo.png" class="logo-img" alt="Bake Bros Logo" />
+      <div class="logo">Bake <span>Bros</span></div>
+    </div>
+
+    <a
+      class="btn-primary"
+      href="https://wa.me/917032945916?text=Hi%20Bake%20Bros%20👋%0AI%20would%20like%20to%20order%20cakes%2C%20desserts%20and%20cookies."
+      target="_blank"
+    >
+      WhatsApp Order
+    </a>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero container">
+  <div>
+    <h1>Fresh homemade <span>desserts & bakes</span></h1>
+    <p>
+      We prepare cakes, pastries, desserts, cake jars & cookies fresh after you order,
+      maintaining quality, hygiene, and taste.
+    </p>
+    <br />
+    <a
+      class="btn-primary"
+      href="https://wa.me/917032945916"
+      target="_blank"
+    >
+      Order Now
+    </a>
+  </div>
+
+  <div style="text-align:center;">
+    <img src="bake-bros-logo.png" style="max-width:280px;width:100%;" alt="Bake Bros" />
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="container">
+  <h2>Menu Highlights</h2>
+  <div class="menu-grid">
+    <div class="card">🎂 Cakes</div>
+    <div class="card">🥐 Pastries</div>
+    <div class="card">🍰 Desserts & Cake Jars</div>
+    <div class="card">🍪 Cookies & Brownies</div>
+  </div>
+</section>
+
+<!-- BROCHURE SECTION -->
+<section class="container">
+  <h2>Our Brochure</h2>
+  <div style="display:flex; justify-content:center; margin-top:1.5rem;">
+    <img
+      src="BakeBros.png"
+      alt="Bake Bros Brochure"
+      class="brochure-img"
+    />
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="container">
+  <h2>📍 Location & Contact</h2>
+  <p>
+    BakeBros Cloud Kitchen, Gowdavalli, Medchal, Hyderabad – 501401
+    <br /><br />
+    📍
+    <a href="https://maps.app.goo.gl/oHsP3GxEFPmtTTwbA" target="_blank">
+      View on Google Maps
+    </a>
+    <br /><br />
+    📧 <b>bakebroshyderabad@gmail.com</b><br />
+    📲 Orders via WhatsApp
+  </p>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container row">
+    <div>© <span id="year"></span> Bake Bros. All rights reserved.</div>
+    <div>
+      📍 <a href="https://maps.app.goo.gl/oHsP3GxEFPmtTTwbA" target="_blank">Google Maps</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
